@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sphere</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="overflow-x-hidden">
+    <div class="w-full">
+      <nav class="fixed top-0 flex justify-between items-center left-0 w-full py-10 px-32">
+        <h3 class="text-white tracking-tight">Maninder</h3>
+        <div class="flex justify-between items-center gap-10">
+          <a href="#" class="text-white">Home</a>
+          <a href="#" class="text-white">About</a>
+          <a href="#" class="text-white">Contact</a>
+          <a href="#" class="text-white">Projects</a>
+        </div>
+      </nav>
+     <div class="landing w-full h-[200vh]">
+      <div class="w-full h-screen sticky top-0 left-0">
+          <canvas id="canvasleft" class="absolute top-0 left-0 w-full h-full pointer-events-none z-[-1]"></canvas>
+          <h1 class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-8xl font-bold tracking-tighter text-white">Welcome</h1>
+          <p class=" absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-0 pointer-events-none text-2xl text-center tracking-tight leading-loose text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt totam nihil doloremque iste minus officia officiis quod amet quos, excepturi dolores impedit ipsum nisi itaque nemo tempore tempora, fugiat consequuntur neque accusamus, tenetur quis. Nisi numquam voluptate necessitatibus, at pariatur eaque sequi.</p>
+        </div>
+      
+     </div>
+
+    </div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
